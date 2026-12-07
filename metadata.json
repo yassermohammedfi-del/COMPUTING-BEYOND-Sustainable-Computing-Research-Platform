@@ -1,0 +1,6 @@
+{
+  "name": "قانون مور: كفاءة المعالجات والطاقة | Moore's Law Research",
+  "description": "منصة بحثية أكاديمية تفاعلية تستعرض تطور المعالجات، حدود الطاقة والحرارة، الطلب الرقمي، مقارنة الخوادم بمعيار SPECpower، ومسرعات GPU وTPU.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
